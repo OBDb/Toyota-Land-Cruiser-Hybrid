@@ -25,6 +25,12 @@ test_cases:
     7DA1009621F9A0E0042
     7DA21C003EE00000000
 - expected_values:
+    LCH_HVBAT_C: -3.3
+    LCH_HVBAT_V: 293
+  response: |-
+    7DA1009621F9A0E0049
+    7DA2140FFDF00000000
+- expected_values:
     LCH_HVBAT_C: -0.4
     LCH_HVBAT_V: 294
   response: |-
