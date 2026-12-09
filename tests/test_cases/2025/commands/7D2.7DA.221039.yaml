@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.221039
+test_cases:
+- expected_values:
+    LCH_FRONT_REAR_MOTOR_TQ: -30.452
+  response: 7DA076210391A3D090C
+- expected_values:
+    LCH_FRONT_REAR_MOTOR_TQ: -30.335
+  response: 7DA076210391AE10981
